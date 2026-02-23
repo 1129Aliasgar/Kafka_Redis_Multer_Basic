@@ -1,0 +1,49 @@
+.post-section {
+  min-height: 100vh;
+  background-color: #c4c4c4; /* light gray */
+  padding: 1rem;
+}
+
+.post-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #111827;
+  border-bottom: 1px solid #111827;
+}
+
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+}
+
+.post-card {
+  background-color: #6c6c6c;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease ;
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+}
+
+.post-image {
+  width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.post-caption {
+  padding: 0 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #dfebff;
+}
+
+.no-post {
+  text-align: center;
+  color: #6b7280;
+  font-size: 1.1rem;
+}
