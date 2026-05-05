@@ -1,26 +1,20 @@
 # Kafka&Redis_Basic & Multer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Kafka-1.0.0-blue" height="50" width="200" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Redis-1.0.0-blue" height="50" width="200" />
-</p>
+<div align="center"> <img src="https://img.shields.io/badge/Kafka-1.0.0-blue" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Redis-1.0.0-blue" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Node.js-16.17.0-green" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Express-4.17.3-green" height="40" /> &nbsp; <img src="https://img.shields.io/badge/MongoDB-4.9.0-green" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Cloudinary-1.0.0-green" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Multer-1.4.5-green" height="40" /> </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-16.17.0-green" height="50" width="200" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Express-4.17.3-green" height="50" width="200" />
-</p>
+## Overview
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4.9.0-green" height="50" width="200" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Cloudinary-1.0.0-green" height="50" width="200" />
-</p>
+### This project demonstrates how to build a simple media upload service using Kafka, Redis, and Multer in a Node.js / Express application.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Multer-1.4.5-green" height="50" width="200" />
-</p>
+### It shows how to:
+
+- upload images with Multer
+- store media in Cloudinary
+- manage post data in MongoDB
+- use Redis for fast temporary caching
+- use Kafka for asynchronous event-driven processing
+
+### The project is intentionally small and focused, making it useful as a starter reference for backend architecture patterns.
 
 ## Description
 
